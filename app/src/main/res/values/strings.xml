@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CoverPhoto Mask</string>
+    <string name="a11y_desc">Shows your cover photo as a touch-transparent mask so your automation can work underneath. This service does not read your screen content or your typing — it only displays the photo overlay.</string>
+</resources>
