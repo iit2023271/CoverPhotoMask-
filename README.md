@@ -64,7 +64,7 @@ Bottom presets sit ~30dp off the bottom edge on purpose, so Android's Home gestu
 
 ## 🎬 Demo video
 
-<!-- DEMO_VIDEO_URL -->
+https://github.com/user-attachments/assets/b7e5da7a-03bb-4a09-bba7-99e729d2a9d9
 
 Picking a photo, SHOW COVER, the opacity slider, the swipe-trigger settings, the notification controls, and the shake/power emergency-off — about 91 seconds. The video is a recreated walkthrough, not a phone screen recording. Also attached to the [v2.8 release](https://github.com/iit2023271/CoverPhotoMask-/releases/tag/v2.8) if you want to download it.
 
